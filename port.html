@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bhagya J S — UI Designer & Front-End Developer</title>
+  <meta name="description" content="Portfolio of Bhagya J S — UI Designer & Front-End Developer (HTML, CSS, Bootstrap, Figma, Power BI)"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#4f46e5;--muted:#4b5563;--light:#f9fafb;--border:#e5e7eb;--radius:12px}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;line-height:1.6;color:#111827;background:#ffffff}
+    a{color:var(--accent);text-decoration:none}
+
+    .container-fluid{width:100%;padding:50px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--border);padding-bottom:10px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:60px;height:60px;border-radius:var(--radius);background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    nav a{margin-left:16px;font-weight:600;transition:color .2s}
+    nav a:hover{color:#1e40af}
+
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:28px;margin-top:28px;align-items:start}
+    .card{background:var(--light);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:0 3px 10px rgba(0,0,0,0.04)}
+
+    .intro h2{margin:0 0 8px;font-size:22px;color:#111827}
+    .intro p{margin:0;color:var(--muted)}
+    .cta{margin-top:14px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:var(--radius);background:var(--accent);color:white;font-weight:600;text-decoration:none;transition:background .2s}
+    .btn:hover{background:#4338ca}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .skill{background:#eef2ff;padding:6px 10px;border-radius:8px;font-size:13px;color:#3730a3}
+
+    .right .contact{display:flex;flex-direction:column;gap:8px}
+    .meta{font-size:13px;color:var(--muted)}
+
+    section{margin-top:32px}
+    h3.section-title{margin:0 0 12px;font-size:20px;color:#111827;border-left:4px solid var(--accent);padding-left:8px}
+
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+    .project{padding:16px;border-radius:var(--radius);background:white;border:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:transform .2s}
+    .project:hover{transform:translateY(-4px)}
+    .project h4{margin:0 0 6px;color:#1e3a8a}
+    .project p{margin:0 0 6px;color:var(--muted);font-size:14px}
+
+    .case{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:center}
+    .case .img{height:220px;border-radius:var(--radius);background-image:url('Technician-Tracking-Software-Field-Technician-Software-10-29-2025_10_39_AM.png');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;color:#1e3a8a;font-weight:800;text-align:center;padding:10px}
+    .case .img a{background:rgba(255,255,255,0.8);padding:6px 12px;border-radius:8px;color:#1e3a8a;font-weight:700;text-decoration:none}
+    .case .img a:hover{background:white}
+
+    .metrics{display:flex;gap:12px;margin-top:12px}
+    .metric{background:#eef2ff;padding:10px;border-radius:10px;color:#3730a3}
+
+    footer{margin-top:36px;padding:18px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:14px}
+
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.case{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container-fluid">
+    <header>
+      <div class="brand">
+        <div class="avatar">BJ</div>
+        <div>
+          <h1>Bhagya J S</h1>
+          <p class="lead">UI Designer & Front-End Developer — HTML · CSS · Bootstrap · Figma · Power BI</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#case-studies">Case Study</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="intro card">
+        <h2>Designing clear interfaces & building them too.</h2>
+        <p>I’m a UI Designer with 3+ years of experience specialising in responsive interfaces, front-end development and data visualization using Power BI. I turn UX concepts into functional interfaces and dashboards that help teams make better decisions.</p>
+
+        <div class="skills">
+          <div class="skill">Figma</div>
+          <div class="skill">Adobe XD</div>
+          <div class="skill">HTML5</div>
+          <div class="skill">CSS3</div>
+          <div class="skill">Bootstrap</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Power BI</div>
+          <div class="skill">SQL</div>
+        </div>
+
+        <div class="cta">
+          <a class="btn" href="#contact">Hire / Contact</a>
+        </div>
+      </div>
+
+      <div class="right card">
+        <div class="contact">
+          <div><strong>Email:</strong> <span class="meta">bhagyajs1997@gmail.com</span></div>
+          <div><strong>Phone:</strong> <span class="meta">+91 85908 00685</span></div>
+          <div><strong>Location:</strong> <span class="meta">Kerala, India</span></div>
+          <div><strong>LinkedIn:</strong> <span class="meta"><a href="https://www.linkedin.com/in/bhagya-ui" target="_blank">linkedin.com/in/bhagya-ui</a></span></div>
+          <div><strong>Availability:</strong> <span class="meta">Immediately</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h3 class="section-title">Selected Projects</h3>
+      <div class="projects">
+        <article class="project">
+          <h4>Reach Out Suite (Fingent Global Solutions)</h4>
+          <p>Enterprise web product — responsive front-end components, design system elements and integration with backend APIs.</p>
+          <p class="meta">Role: UI Designer · 2022–2025 · Tools: Figma, HTML, CSS, Bootstrap, JS</p>
+          <a href="https://www.reachoutsuite.com" target="_blank">🔗 Live</a>
+        </article>
+
+        <article class="project">
+          <h4>Orange Basket (E-commerce)</h4>
+          <p>Online store built with HTML, CSS, Bootstrap and jQuery with mobile-first navigation and optimized checkout flows.</p>
+          <p class="meta">Role: UI & Front-End · 2021–2022</p>
+          <a href="https://dev.orangebasket.qa/category/Bakery" target="_blank">🔗 Live</a>
+        </article>
+
+        <article class="project">
+          <h4>Analysis of Chemical Components (MDTRESY)</h4>
+          <p>Power BI dashboards for visualizing chemical analysis results and enabling management decisions through interactive reports.</p>
+          <p class="meta">Role: Data Analyst (Power BI) · 2025 · Tools: Power BI, DAX, Power Query</p>
+        </article>
+
+        <article class="project">
+          <h4>Personal — UI Components Library</h4>
+          <p>Collection of reusable UI components and patterns for faster front-end development across projects (buttons, forms, cards, grids).</p>
+          <p class="meta">Role: Front-End Developer · 2023</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="case-studies">
+      <h3 class="section-title">Case Study — Reach Out Suite</h3>
+      <div class="case card">
+        <div>
+          <h4>Problem</h4>
+          <p class="meta">The product needed a consistent, responsive UI to support multiple enterprise modules while reducing development time.</p>
+
+          <h4>Approach</h4>
+          <ol style="color:var(--muted)">
+            <li>Reviewed existing screens and mapped common patterns.</li>
+            <li>Created wireframes & interactive prototypes in Figma.</li>
+            <li>Built a lightweight component library using Bootstrap and custom CSS.</li>
+            <li>Ensured pixel-perfect implementation and accessibility compliance.</li>
+          </ol>
+
+          <h4>Outcome</h4>
+          <p class="meta">Delivered modular UI components that reduced front-end development time and improved design consistency.</p>
+
+          <div class="metrics">
+            <div class="metric"><strong>3+</strong><div class="meta">years experience</div></div>
+            <div class="metric"><strong>10+</strong><div class="meta">components built</div></div>
+            <div class="metric"><strong>5</strong><div class="meta">enterprise modules</div></div>
+          </div>
+        </div>
+        <div class="img"><a href="https://www.reachoutsuite.com/" target="_blank">Reach Out Suite Preview ↗</a></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="section-title">Skills & Tools</h3>
+      <div class="card">
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <div style="min-width:180px"><strong>Design & Prototyping</strong><div class="meta">Figma, Adobe XD, Wireframing, Prototyping</div></div>
+          <div style="min-width:180px"><strong>Front-End</strong><div class="meta">HTML5, CSS3, Bootstrap, JavaScript, jQuery, Responsive Design</div></div>
+          <div style="min-width:180px"><strong>Data & Analytics</strong><div class="meta">Power BI, Excel, SQL, Power Query, DAX</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3 class="section-title">Education & Certifications</h3>
+      <div class="card">
+        <div><strong>B.Tech — Computer Science</strong><div class="meta">Heera College of Engineering and Technology, Kerala Technological University (2016–2020)</div></div>
+        <div style="margin-top:10px"><strong>Certifications</strong><div class="meta">Google: Data, Data Everywhere (Coursera) · Microsoft Power BI Training (Visual Path)</div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 class="section-title">Contact</h3>
+      <div class="card">
+        <p>If you’d like to collaborate or request my resume, reach me at <strong>bhagyajs1997@gmail.com</strong> or connect on LinkedIn: <a href="https://www.linkedin.com/in/bhagya-ui" target="_blank">linkedin.com/in/bhagya-ui</a>.</p>
+        <p class="meta">Phone: +91 85908 00685 · Location: Kerala, India · Availability: Immediately</p>
+      </div>
+    </section>
+
+    <footer>
+      © Bhagya J S — UI Designer & Front-End Developer · Made with ❤️ in Kerala
+    </footer>
+  </div>
+</body>
+</html>
